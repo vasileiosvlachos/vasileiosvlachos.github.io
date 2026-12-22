@@ -1,0 +1,30 @@
+election,date,judgement,probability_percent,happened,note
+Brazil presidential run-off,25 October 2026,Lula wins the run-off,55,yes,
+Brazil presidential run-off,25 October 2026,The margin is under 2 points,65,no,
+Brazil presidential run-off,25 October 2026,Irregular adverts and synthetic content circulate through polling day,95,yes,
+Brazil presidential run-off,25 October 2026,The loser does not concede on election night,45,yes,
+Serbia parliamentary election,25 October 2026,The Student List wins the most votes,55,yes,
+Serbia parliamentary election,25 October 2026,The Student List wins a majority alone,35,yes,
+Serbia parliamentary election,25 October 2026,The campaign is structurally unfair,95,yes,
+Israel knesset election,27 October 2026,Neither bloc reaches 61 seats without the Arab lists,80,yes,
+Israel knesset election,27 October 2026,Yashar finishes as the largest party,50,no,
+Israel knesset election,27 October 2026,Influence operations run through polling day,95,yes,
+United States midterm elections,3 November 2026,Democrats win the House,90,yes,
+United States midterm elections,3 November 2026,Democrats win the Senate,67,yes,
+United States midterm elections,3 November 2026,"Russia, China and Iran run influence operations",95,yes,
+United States midterm elections,3 November 2026,A close race sees a sustained certification dispute,40,no,
+New Zealand general election,7 November 2026,No bloc reaches a majority without Opportunity,55,yes,model settings chosen after the result
+New Zealand general election,7 November 2026,Labour wins more party votes than National,65,yes,model settings chosen after the result
+New Zealand general election,7 November 2026,National wins more seats than Labour,75,yes,model settings chosen after the result
+New Zealand general election,7 November 2026,Opportunity clears the 5% threshold,80,yes,model settings chosen after the result
+New Zealand general election,7 November 2026,No government deal before the official results,85,yes,model settings chosen after the result
+Spain general election,29 November 2026,The PP and Vox win a majority together,70,yes,probability revised after the election; earlier version 75-80
+Spain general election,29 November 2026,The PP finishes first,85,yes,
+The Gambia presidential election,5 December 2026,Adama Barrow wins a third term,65,yes,
+The Gambia presidential election,5 December 2026,The winner takes less than half the vote,85,yes,
+The Gambia presidential election,5 December 2026,The main losing candidate disputes the result,40,no,
+The Gambia presidential election,5 December 2026,Misleading and AI-altered content circulates through polling day,95,yes,
+Israel knesset election,27 October 2026,Gadi Eisenkot becomes prime minister,40,open at review,
+New Zealand general election,7 November 2026,Christopher Luxon remains prime minister,70,open at review,
+Spain general election,29 November 2026,Alberto Núñez Feijóo becomes prime minister,80,open at review,
+Spain general election,29 November 2026,Vox enters the government with ministries,45,open at review,

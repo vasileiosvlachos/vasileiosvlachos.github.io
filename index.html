@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vasileios Vlachos: open-source election assessments</title>
+<meta name="description" content="Seven open-source assessments of 2026 elections by Vasileios Vlachos, with every probability checked against the result.">
+<meta property="og:title" content="Vasileios Vlachos: open-source election assessments"><meta property="og:description" content="Seven 2026 elections, with every probability checked against the result.">
+<style>
+@font-face{font-family:Schibsted;src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--ink:#18243a;--soft:#55617a;--line:#cfd6e2;--wash:#eaeef5;--paper:#fbfcfe;--stain:#5a2a8c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 Schibsted,"Helvetica Neue",Arial,sans-serif}
+.w{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--stain);text-underline-offset:.18em;text-decoration-thickness:.07em}a:focus-visible{outline:3px solid var(--stain);outline-offset:3px}
+.top{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;align-items:baseline;padding:1.5rem 0;border-bottom:1px solid var(--line)}.top strong{margin-right:auto;font-size:1.125rem}
+h1{font-size:clamp(2.2rem,5.6vw,4.1rem);line-height:1.03;letter-spacing:-.028em;font-weight:750;max-width:17ch;margin:3.2rem 0 1.2rem;text-wrap:balance}
+.lead{font-size:1.2rem;max-width:38em;margin:0 0 2.6rem;color:var(--soft)}
+h2{font-size:1.75rem;letter-spacing:-.015em;line-height:1.15;margin:4.5rem 0 .8rem}
+.board{border-top:2px solid var(--ink);padding-top:1.1rem}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin:0 0 1rem;font-size:.95rem}
+.dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.5em;border:2px solid var(--stain);vertical-align:-.06em}.dot.y{background:var(--stain)}
+.scale,.row{display:grid;grid-template-columns:8.5rem 1fr;gap:0 1.4rem;align-items:center}
+.scale .t{position:relative;height:1.6rem;font-size:.85rem;color:var(--soft);margin:0 1rem}.scale .t span{position:absolute;transform:translateX(-50%)}
+.row{color:inherit;text-decoration:none;border-top:1px solid var(--line)}.row:hover{background:var(--wash)}.rc{font-weight:600}
+.track{position:relative;height:3.1rem;margin:0 1rem;background:linear-gradient(90deg,transparent calc(50% - .5px),var(--line) calc(50% - .5px),var(--line) calc(50% + .5px),transparent calc(50% + .5px))}
+.m{position:absolute;top:50%;width:1.35rem;height:1.35rem;margin:-.675rem 0 0 -.675rem;border-radius:50%;border:2.5px solid var(--stain);background:var(--paper);box-shadow:0 0 0 1.5px var(--paper)}.m.y{background:var(--stain)}
+.read{border-top:1px solid var(--line);padding-top:1rem;max-width:44em}
+article{display:grid;grid-template-columns:12rem 1fr;gap:0 2.5rem;border-top:1px solid var(--line);padding:2.2rem 0}
+article h3{font-size:1.6rem;line-height:1.1;letter-spacing:-.015em;margin:0 0 .4rem}article header p{margin:0;color:var(--soft);font-size:.95rem}
+dl{margin:0 0 1.4rem;display:grid;grid-template-columns:9rem 1fr;gap:.55rem 1.2rem;max-width:46rem}dt{font-weight:650}dd{margin:0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;max-width:46rem}th,td{text-align:left;padding:.45rem .9rem .45rem 0;border-top:1px solid var(--line);vertical-align:top}thead th{border-top:0;color:var(--soft);font-weight:500}.num{text-align:right;font-variant-numeric:tabular-nums;padding-right:1.6rem}td:last-child{white-space:nowrap}.open td{color:var(--soft)}
+.note{font-size:.9rem;color:var(--soft);margin:.6rem 0 0}.files{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin:1.2rem 0 0;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 3.5rem}.two p{margin:.2rem 0 1rem}
+footer{border-top:1px solid var(--line);margin-top:4rem;padding:1.5rem 0 3rem;color:var(--soft);font-size:.95rem}
+@media(max-width:46rem){article,.two{grid-template-columns:1fr}article header{margin-bottom:1rem}dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}.scale,.row{grid-template-columns:1fr}.scale .rc{display:none}.row{padding-top:.6rem}.track{height:2.3rem}h1{margin-top:2.2rem}h2{margin-top:3.2rem}.num{padding-right:.9rem}td:last-child{white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.row:hover{background:none}}
+</style></head><body><div class="w">
+<div class="top"><strong>Vasileios Vlachos</strong><a href="mailto:basilisblaxos02@gmail.com">basilisblaxos02@gmail.com</a><a href="https://www.linkedin.com/in/vasileios-vlachos-a2b61220a">LinkedIn</a></div>
+<main>
+<h1>Seven elections: what I judged and what happened</h1>
+<p class="lead">Open-source assessments of seven elections in late 2026. Each one gives key judgements with a probability, and ends with a review against the official result.</p>
+<section class="board" aria-labelledby="bh"><h2 id="bh" style="margin-top:0">Every judgement with a clear outcome</h2>
+<p class="key"><span><span class="dot y"></span>It happened</span><span><span class="dot n"></span>It did not happen</span></p>
+<div class="scale" aria-hidden="true"><span class="rc"></span><span class="t"><span style="left:0">0%</span><span style="left:50%">50%</span><span style="left:100%">100%</span></span></div>
+<a class="row" href="#brazil" aria-label="Brazil: 3 of 4 judged events happened. Go to details."><span class="rc">Brazil</span><span class="track"><span class="m y" style="left:55%" title="Lula wins the run-off: 55%, happened"></span><span class="m n" style="left:65%" title="The margin is under 2 points: 65%, did not happen"></span><span class="m y" style="left:95%" title="Irregular adverts and synthetic content circulate through polling day: 95%, happened"></span><span class="m y" style="left:45%" title="The loser does not concede on election night: 45%, happened"></span></span></a>
+<a class="row" href="#serbia" aria-label="Serbia: 3 of 3 judged events happened. Go to details."><span class="rc">Serbia</span><span class="track"><span class="m y" style="left:55%" title="The Student List wins the most votes: 55%, happened"></span><span class="m y" style="left:35%" title="The Student List wins a majority alone: 35%, happened"></span><span class="m y" style="left:95%" title="The campaign is structurally unfair: 95%, happened"></span></span></a>
+<a class="row" href="#israel" aria-label="Israel: 2 of 3 judged events happened. Go to details."><span class="rc">Israel</span><span class="track"><span class="m y" style="left:80%" title="Neither bloc reaches 61 seats without the Arab lists: 80%, happened"></span><span class="m n" style="left:50%" title="Yashar finishes as the largest party: 50%, did not happen"></span><span class="m y" style="left:95%" title="Influence operations run through polling day: 95%, happened"></span></span></a>
+<a class="row" href="#us" aria-label="United States: 3 of 4 judged events happened. Go to details."><span class="rc">United States</span><span class="track"><span class="m y" style="left:90%" title="Democrats win the House: 90%, happened"></span><span class="m y" style="left:67%" title="Democrats win the Senate: 67%, happened"></span><span class="m y" style="left:95%" title="Russia, China and Iran run influence operations: 95%, happened"></span><span class="m n" style="left:40%" title="A close race sees a sustained certification dispute: 40%, did not happen"></span></span></a>
+<a class="row" href="#new-zealand" aria-label="New Zealand: 5 of 5 judged events happened. Go to details."><span class="rc">New Zealand</span><span class="track"><span class="m y" style="left:55%" title="No bloc reaches a majority without Opportunity: 55%, happened"></span><span class="m y" style="left:65%" title="Labour wins more party votes than National: 65%, happened"></span><span class="m y" style="left:75%" title="National wins more seats than Labour: 75%, happened"></span><span class="m y" style="left:80%" title="Opportunity clears the 5% threshold: 80%, happened"></span><span class="m y" style="left:85%" title="No government deal before the official results: 85%, happened"></span></span></a>
+<a class="row" href="#spain" aria-label="Spain: 2 of 2 judged events happened. Go to details."><span class="rc">Spain</span><span class="track"><span class="m y" style="left:70%" title="The PP and Vox win a majority together: 70%, happened"></span><span class="m y" style="left:85%" title="The PP finishes first: 85%, happened"></span></span></a>
+<a class="row" href="#gambia" aria-label="The Gambia: 3 of 4 judged events happened. Go to details."><span class="rc">The Gambia</span><span class="track"><span class="m y" style="left:65%" title="Adama Barrow wins a third term: 65%, happened"></span><span class="m y" style="left:85%" title="The winner takes less than half the vote: 85%, happened"></span><span class="m n" style="left:40%" title="The main losing candidate disputes the result: 40%, did not happen"></span><span class="m y" style="left:95%" title="Misleading and AI-altered content circulates through polling day: 95%, happened"></span></span></a>
+
+<p class="read">The further right a dot sits, the more likely I judged the event. Of the 20 events I rated above 50%, 19 happened. Of the 5 I rated at 50% or below, 2 happened. Judgements still open, or that cannot be measured, are left out. The New Zealand row flatters me, because some model settings were chosen after the result.</p>
+</section>
+<section><h2>The assessments</h2>
+<article id="brazil">
+<header><h3>Brazil</h3><p>Presidential run-off<br>25 October 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>Lula slightly more likely to win, against both final polls. A contested result was the main risk.</dd><dt>What happened</dt><dd>Lula won with 51.79%. Flávio Bolsonaro refused to concede on the night, then dropped his challenge the next day.</dd><dt>What I learned</dt><dd>I got the direction right and the margin wrong. A pollster’s error in one round does not predict which way it will miss in the next.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>Lula wins the run-off</td><td class="num">55%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The margin is under 2 points</td><td class="num">65%</td><td><span class="dot n" aria-hidden="true"></span>Did not happen</td></tr><tr><td>Irregular adverts and synthetic content circulate through polling day</td><td class="num">95%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The loser does not concede on election night</td><td class="num">45%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr></tbody></table>
+<p class="files"><a href="assessments/P01_Brazil_Runoff_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P01_Brazil_Runoff_2026_OSINT_Assessment.pdf">Full assessment, 12 pages (PDF)</a></p>
+</div></article>
+<article id="serbia">
+<header><h3>Serbia</h3><p>Parliamentary election<br>25 October 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>The Student List more likely to come first than Vučić’s SNS, but not to win a majority alone.</dd><dt>What happened</dt><dd>The Student List won 53% of the vote and 140 of 250 seats, an outright majority.</dd><dt>What I learned</dt><dd>Turnout decided it. I had named high turnout as the trigger for a majority, and then gave it too little weight.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>The Student List wins the most votes</td><td class="num">55%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The Student List wins a majority alone</td><td class="num">35%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The campaign is structurally unfair</td><td class="num">95%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr></tbody></table>
+<p class="files"><a href="assessments/P02_Serbia_Parliamentary_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P02_Serbia_Parliamentary_2026_OSINT_Assessment.pdf">Full assessment, 12 pages (PDF)</a></p>
+</div></article>
+<article id="israel">
+<header><h3>Israel</h3><p>Knesset election<br>27 October 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>A deadlock, with neither bloc reaching 61 seats without the Arab lists.</dd><dt>What happened</dt><dd>The blocs won 53 and 48 seats, and the Arab lists a record 19. Likud, not Yashar, finished as the largest party.</dd><dt>What I learned</dt><dd>Weight pollsters by their past accuracy, not their reputation. Mainstream polls understated Likud by about six seats.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>Neither bloc reaches 61 seats without the Arab lists</td><td class="num">80%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>Yashar finishes as the largest party</td><td class="num">50%</td><td><span class="dot n" aria-hidden="true"></span>Did not happen</td></tr><tr><td>Influence operations run through polling day</td><td class="num">95%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr class="open"><td>Gadi Eisenkot becomes prime minister</td><td class="num">40%</td><td>Open at review</td></tr></tbody></table>
+<p class="files"><a href="assessments/P03_Israel_Knesset_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P03_Israel_Knesset_2026_OSINT_Assessment.pdf">Full assessment, 11 pages (PDF)</a></p>
+</div></article>
+<article id="us">
+<header><h3>United States</h3><p>Midterm elections<br>3 November 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>A Democratic House highly likely, at about 235 seats. The Senate leaning Democratic, at 51 or 52.</dd><dt>What happened</dt><dd>Democrats won both chambers, with at least 259 House seats and 56 Senate seats. Both totals were above my ranges.</dd><dt>What I learned</dt><dd>My own alternative case said the wave was bigger than the polls. I wrote it down and did not act on it.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>Democrats win the House</td><td class="num">90%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>Democrats win the Senate</td><td class="num">67%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>Russia, China and Iran run influence operations</td><td class="num">95%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>A close race sees a sustained certification dispute</td><td class="num">40%</td><td><span class="dot n" aria-hidden="true"></span>Did not happen</td></tr></tbody></table>
+<p class="files"><a href="assessments/P04_US_Midterms_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P04_US_Midterms_2026_OSINT_Assessment.pdf">Full assessment, 10 pages (PDF)</a></p>
+</div></article>
+<article id="new-zealand">
+<header><h3>New Zealand</h3><p>General election<br>7 November 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>A hung parliament, with the Opportunity party deciding who governs.</dd><dt>What happened</dt><dd>The two sides tied on 65 seats each. Opportunity won 7 seats and holds the balance.</dd><dt>What I learned</dt><dd>Some model settings were chosen after the result was known, so this accuracy is flattering. The next model should be frozen and dated before polling day.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>No bloc reaches a majority without Opportunity</td><td class="num">55%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>Labour wins more party votes than National</td><td class="num">65%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>National wins more seats than Labour</td><td class="num">75%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>Opportunity clears the 5% threshold</td><td class="num">80%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>No government deal before the official results</td><td class="num">85%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr class="open"><td>Christopher Luxon remains prime minister</td><td class="num">70%</td><td>Open at review</td></tr></tbody></table>
+<p class="files"><a href="assessments/P05_New_Zealand_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P05_New_Zealand_General_Election_2026_OSINT_Assessment.pdf">Full assessment, 13 pages (PDF)</a></p>
+</div></article>
+<article id="spain">
+<header><h3>Spain</h3><p>General election<br>29 November 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>A majority for the PP and Vox together, with the PP first.</dd><dt>What happened</dt><dd>The PP and Vox won 186 seats, ten more than a majority. Vox won 52 seats, below its polls.</dd><dt>What I learned</dt><dd>I corrected too heavily for the polling miss of 2023. One past error is not enough to set the size of a correction.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>The PP and Vox win a majority together</td><td class="num">70%*</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The PP finishes first</td><td class="num">85%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr class="open"><td>Alberto Núñez Feijóo becomes prime minister</td><td class="num">80%</td><td>Open at review</td></tr><tr class="open"><td>Vox enters the government with ministries</td><td class="num">45%</td><td>Open at review</td></tr></tbody></table><p class="note">* The 70% figure was revised after the election. An earlier version of this report gave 75–80%.</p>
+<p class="files"><a href="assessments/P06_Spain_General_Election_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P06_Spain_General_Election_2026_OSINT_Assessment.pdf">Full assessment, 11 pages (PDF)</a></p>
+</div></article>
+<article id="gambia">
+<header><h3>The Gambia</h3><p>Presidential election<br>5 December 2026</p></header>
+<div class="body">
+<dl><dt>What I judged</dt><dd>A third term for Barrow, with less than half the vote, because the opposition was split.</dd><dt>What happened</dt><dd>Barrow won with 39.3%. Both main rivals conceded.</dd><dt>What I learned</dt><dd>An independent candidate who barely appeared in the polls took 11%. Where polling is thin, treat “others” as a variable.</dd></dl>
+<table><thead><tr><th scope="col">Judgement</th><th scope="col" class="num">Probability</th><th scope="col">Outcome</th></tr></thead><tbody><tr><td>Adama Barrow wins a third term</td><td class="num">65%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The winner takes less than half the vote</td><td class="num">85%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr><tr><td>The main losing candidate disputes the result</td><td class="num">40%</td><td><span class="dot n" aria-hidden="true"></span>Did not happen</td></tr><tr><td>Misleading and AI-altered content circulates through polling day</td><td class="num">95%</td><td><span class="dot y" aria-hidden="true"></span>Happened</td></tr></tbody></table>
+<p class="files"><a href="assessments/P07_Gambia_Presidential_2026_Executive_Summary.pdf">One-page summary (PDF)</a><a href="assessments/P07_Gambia_Presidential_2026_OSINT_Assessment.pdf">Full assessment, 10 pages (PDF)</a></p>
+</div></article>
+</section>
+<section><h2>How I work</h2><div class="two"><div>
+<p>Every assessment opens with the bottom line and the key judgements, then sets out the forecast, the information environment, warning signs and source register.</p>
+<p>Probabilities follow the UK intelligence community’s PHIA yardstick, so “likely” always means the same range. Sources are graded for reliability on the Admiralty scale, with between 16 and 44 per report.</p>
+<p>Foreign manipulation is attributed only as far as the evidence allows. I rely on published technical findings and hold no first-hand platform data.</p></div><div>
+<p>Pre-election sections use only sources published before each stated cut-off. The PDFs here are the final versions, produced on 12 December 2026 with the reviews added.</p>
+<p>The analysis and judgements are mine. AI tools helped with finding sources, drafting, modelling code and charts, as each report states.</p>
+<p>These are independent portfolio pieces. No client, employer or government commissioned them. The figures behind the chart are in <a href="data/judgements.csv">a data file (CSV)</a>.</p></div></div></section>
+<section><h2>About me</h2><p style="max-width:44em">I am studying for an MA in Intelligence and International Security at King’s College London. Before that I wrote briefing papers and risk assessments during national service in the Hellenic Army’s Operational Planning and Defence Doctrines Directorate, and monitored Türkiye’s diplomatic and trade activity as an intern at the Hellenic Ministry of Foreign Affairs. I work in Greek, English and French.</p></section>
+</main>
+<footer>© 2026 Vasileios Vlachos. You may quote these assessments with credit.</footer>
+</div></body></html>
